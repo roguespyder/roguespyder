@@ -36,7 +36,7 @@ From bare metal to modern AI platforms.
 
 ## Projects & Research
 
-### RogueSpyder Ops
+### [RogueSpyder Ops](https://github.com/roguespyder/homelab-ops)
 
 **AI-enabled infrastructure intelligence**
 
@@ -44,12 +44,11 @@ An independent engineering platform combining infrastructure
 discovery, asset inventory and conversational AI with evidence-based
 operational intelligence.
 
-- Infrastructure discovery and asset inventory
-- Configurable cloud and local AI providers
-- Persistent conversations and source citations
-- Deterministic fallbacks and output validation
-- Containerized Kubernetes deployments
-- Automated testing and delivery pipelines
+- AI-enabled infrastructure discovery and inventory
+- Kubernetes operational intelligence
+- OpenAI and locally hosted Ollama integration
+- Evidence-based responses and deterministic fallbacks
+- Automated testing, containerization and Helm packaging
 
 ![Status](https://img.shields.io/badge/Status-Active_Development-34D399)
 ![Python](https://img.shields.io/badge/Python-111827?logo=python)
@@ -57,13 +56,11 @@ operational intelligence.
 ![OpenAI](https://img.shields.io/badge/OpenAI-111827)
 ![Ollama](https://img.shields.io/badge/Ollama-111827)
 
-### Azure Platform
+### [Azure Platform](https://github.com/roguespyder/azure-platform)
 
 **Cloud-native infrastructure and automated application delivery**
 
-An engineering environment exploring managed Kubernetes,
-infrastructure as code, federated identity, automated deployments
-and Azure AI capabilities.
+An independent engineering project using Azure Kubernetes Service (AKS), Terraform infrastructure as code and GitHub Actions CI/CD. GitHub OIDC federation with Microsoft Entra ID enables short-lived Azure authentication for controlled containerized application deployment. The project also implements Azure AI integration.
 
 ![Status](https://img.shields.io/badge/Status-Active_Development-34D399)
 ![Azure](https://img.shields.io/badge/Azure-111827)
